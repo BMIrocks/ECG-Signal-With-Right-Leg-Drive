@@ -1,0 +1,210 @@
+LTspice 24.0.12 for Windows
+Circuit: * C:\Het Selarka\SEM 4\EW-2\Project_2_EW2\LTSPICE\final_withtlc2272.asc
+Start Time: Thu May  7 04:18:34 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = modified trap
+WARNING: Node VOUT is floating.
+
+WARNING: Less than two connections to node vout.  This node is used by c10.
+Early termination of direct N-R iteration.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 5.5165
+vernier = 0.0625
+vernier = 0.03125
+vernier = 0.015625
+vernier = 0.0078125
+Gmin = 5.49501
+vernier = 0.00390625
+vernier = 0.00195312
+vernier = 0.000976562
+vernier = 0.000488281
+Gmin = 5.50104
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 9.84848%
+Source Step = 17.4242%
+Source Step = 25%
+Source Step = 30.3504%
+vernier = 0.00390625
+Source Step = 30.4214%
+Source Step = 30.5398%
+Source Step = 30.6581%
+Source Step = 30.7765%
+Source Step = 30.8949%
+vernier = 0.00585938
+Source Step = 31.0665%
+Source Step = 31.2441%
+Source Step = 31.4216%
+Source Step = 31.5992%
+Source Step = 31.7768%
+vernier = 0.00878906
+Source Step = 32.0253%
+Source Step = 32.2917%
+Source Step = 32.558%
+Source Step = 32.8243%
+Source Step = 33.0907%
+vernier = 0.0131836
+Source Step = 33.4502%
+Source Step = 33.8497%
+Source Step = 34.2492%
+Source Step = 34.6487%
+Source Step = 35.0482%
+vernier = 0.0197754
+Source Step = 35.5676%
+Source Step = 36.1668%
+Source Step = 36.7661%
+Source Step = 37.3654%
+Source Step = 37.9646%
+vernier = 0.0296631
+Source Step = 38.7137%
+Source Step = 39.6126%
+Source Step = 40.5114%
+Source Step = 41.4103%
+Source Step = 42.3092%
+vernier = 0.0444946
+Source Step = 43.3879%
+Source Step = 44.7362%
+Source Step = 46.0845%
+Source Step = 47.4328%
+Source Step = 48.7811%
+vernier = 0.0667419
+Source Step = 50.3317%
+Source Step = 52.3542%
+Source Step = 54.3767%
+Source Step = 56.3992%
+Source Step = 58.4216%
+vernier = 0.100113
+Source Step = 60.6464%
+Source Step = 63.6801%
+Source Step = 66.7138%
+Source Step = 69.7476%
+Source Step = 72.7813%
+vernier = 0.150169
+Source Step = 75.9667%
+Source Step = 80.5173%
+Source Step = 85.0679%
+Source Step = 89.6185%
+Source Step = 94.169%
+Source Step = 98.7196%
+vernier = 0.225254
+Source stepping succeeded in finding the operating point.
+
+Heightened Def Con from 0.509078 +++++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 +++++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++++++++to 0.509078
+Heightened Def Con from 0.509078 ++++++++++to 0.509078
+Heightened Def Con from 0.509079 ++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 +++++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++++to 0.509079
+Heightened Def Con from 0.509079 ++++++++++++++++to 0.509079
+Heightened Def Con from 1.72908 +++++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 to 1.72908
+Heightened Def Con from 1.72908 to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++++++++++to 1.72908
+Heightened Def Con from 1.72908 +++++++++++++to 1.72908
+Heightened Def Con from 1.72908 ++++++++to 1.72908
+Heightened Def Con from 1.72908 +to 1.72908
+Heightened Def Con from 3.1835 +++++++++++++++++++++++++to 3.1835
+Heightened Def Con from 3.1835 ++++++++++++++++++++++to 3.1835
+Heightened Def Con from 3.1835 +++++++++++to 3.1835
+Heightened Def Con from 3.55908 +++++++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 ++++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 +++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 ++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 ++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 +++++++++++++to 3.55908
+Heightened Def Con from 3.55908 +++++++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 ++++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 +++++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 ++++++++++++++++++to 3.55908
+Heightened Def Con from 3.55908 +++++++++++++++to 3.55908
+N-Period=1
+Fourier components of V(vout)
+DC component:0.00725903
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 6.000e+1	 1.171e-1	 1.000e+0	   78.00°	    0.00°
+    2   	 1.200e+2	 3.362e-1	 2.871e+0	  -95.95°	 -173.95°
+    3   	 1.800e+2	 9.877e-2	 8.433e-1	  -94.39°	 -172.39°
+    4   	 2.400e+2	 6.309e-2	 5.387e-1	  -93.01°	 -171.01°
+    5   	 3.000e+2	 4.461e-2	 3.809e-1	  -90.06°	 -168.06°
+    6   	 3.600e+2	 3.695e-2	 3.155e-1	  -93.13°	 -171.13°
+    7   	 4.200e+2	 3.254e-2	 2.778e-1	  -92.27°	 -170.27°
+    8   	 4.800e+2	 2.712e-2	 2.315e-1	  -91.54°	 -169.54°
+    9   	 5.400e+2	 2.342e-2	 2.000e-1	  -94.46°	 -172.46°
+Partial Harmonic Distortion: 310.790075%
+Total Harmonic Distortion:   316.179068%
+
+
+
+vin_pk: PP(v(v1,ref))=0.0199999 FROM 0 TO 5
+vout_pk: PP(v(vout))=0.827472 FROM 0 TO 5
+cmrr_linear: vout_pk/vin_pk=41.3738
+cmrr_db: 20*log10(vout_pk/vin_pk)=32.3345
+
+Total elapsed time: 23.881 seconds.
+
